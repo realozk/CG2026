@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(g++ -c main.cpp -o main.o)",
-      "Bash(g++ main.o -o app -lfreeglut -lglu32 -lopengl32 -lgdi32)"
-    ]
-  }
-}
